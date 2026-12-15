@@ -7,7 +7,10 @@
 [![LookDev](https://img.shields.io/badge/LookDev-Blender%205.2%20LTS%20%7C%20Cycles%20AgX-E87D0D?style=flat-square&logo=blender)](https://www.blender.org/)
 [![License](https://img.shields.io/badge/License-Proprietary-gray?style=flat-square)](#license)
 
-**Project Atlas** is an advanced, production-grade 3D medical visualization, anatomical atlas, and virtual reality surgical simulation platform. Combining clinical-grade anatomical accuracy (*Complete Anatomy* / *Visible Body* benchmark) with AAA game look development, real-time soft-tissue biomechanics, and interactive procedural training, the platform bridges didactic anatomical exploration and immersive pre-operative rehearsal.
+**Project Atlas** is an experimental 3D medical visualization, anatomical atlas, and virtual reality surgical simulation platform. Combining clinical-grade anatomical accuracy (*Complete Anatomy* / *Visible Body* benchmark) with AAA game look development, real-time soft-tissue biomechanics, and interactive procedural training, the platform bridges didactic anatomical exploration and immersive pre-operative rehearsal.
+
+
+> Educational Unity research prototype. Anatomical and biomechanical accuracy, procedural training outcomes, and performance claims require independent validation; not intended for clinical decisions or surgical planning.
 
 ---
 
@@ -238,3 +241,8 @@ arvr/
 ## 📄 License
 
 This repository and all associated anatomical assets, custom shaders, and simulation code are developed for advanced educational, clinical simulation, and research purposes. All rights reserved.
+
+
+## Maintenance
+
+Open the repository root in the Unity editor version recorded in `ProjectSettings/ProjectVersion.txt`. Preserve `Assets/`, `Packages/` and `ProjectSettings/`; consult `ASSET_MANIFEST.md` for asset provenance. Test XR and non-XR builds separately on target hardware. This is a native Unity project, not a Vercel/Render web service.
